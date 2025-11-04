@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Online Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadAdminPanel()">
+    <div class="container">
+        <header>
+            <h1>Admin Panel</h1>
+            <div class="user-info">
+                <h2>Welcome, <span id="adminName">Administrator</span>!</h2>
+                <button class="btn" onclick="logout()" style="background: #dc3545; max-width: 150px;">Logout</button>
+            </div>
+        </header>
+
+       <!-- <div class="admin-panel">
+            <section class="admin-stats">
+                <h2>System Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalStudents">0</div>
+                        <div class="stat-label">Total Students</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalExams">0</div>
+                        <div class="stat-label">Total Exams</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="examsTaken">0</div>
+                        <div class="stat-label">Exams Taken</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="avgScore">0%</div>
+                        <div class="stat-label">Average Score</div>
+                    </div>
+                </div>
+            </section>-->
+
+            <section class="results-section">
+                <h2>All Exam Results</h2>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Exam</th>
+                                <th>Score</th>
+                                <th>Percentage</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="resultsTable">
+                            <tr>
+                                <td colspan="5" style="text-align: center;">Loading results...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="admin-actions">
+                <h2>Admin Actions</h2>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <!--<button class="btn" onclick="showMessage('Feature coming soon!', 'success')">Manage Exams</button>
+                    <button class="btn" onclick="showMessage('Feature coming soon!', 'success')">Add Questions</button>
+                    <button class="btn" onclick="showMessage('Feature coming soon!', 'success')">View Students</button>-->
+                    <button class="btn" onclick="logout()" style="background: #6c757d;">Logout</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

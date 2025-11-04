@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Results - Online Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadResultsPage()">
+    <div class="container">
+        <header>
+            <h1>Exam Results</h1>
+        </header>
+
+        <div class="result-card">
+            <div class="score-circle" id="scoreCircle">0%</div>
+            <h2>Exam Completed!</h2>
+            <p>Here's how you performed:</p>
+
+            <div class="result-details">
+                <div class="result-item">
+                    <strong>Correct Answers</strong>
+                    <div id="correctAnswers">0</div>
+                </div>
+                <div class="result-item">
+                    <strong>Total Questions</strong>
+                    <div id="totalQuestions">0</div>
+                </div>
+                <div class="result-item">
+                    <strong>Score</strong>
+                    <div id="score">0</div>
+                </div>
+                <div class="result-item">
+                    <strong>Percentage</strong>
+                    <div id="percentage">0%</div>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button class="btn" onclick="window.location.href='student-dashboard.html'" style="margin-right: 15px;">
+                    Back to Dashboard
+                </button>
+                <button class="btn" onclick="window.location.href='index.html'" style="background: #6c757d;">
+                    Take Another Exam
+                </button>
+            </div>
+        </div>
+
+        <div class="performance-tips">
+            <h3>Performance Tips</h3>
+            <ul>
+                <li>Review the questions you got wrong</li>
+                <li>Practice similar questions to improve</li>
+                <li>Manage your time better in the next exam</li>
+                <li>Focus on your weak areas</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

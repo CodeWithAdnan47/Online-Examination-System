@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam - Online Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadExamPage()">
+    <div class="container">
+        <header>
+            <h1 id="examTitle">Exam</h1>
+            <div class="timer" id="timer">30:00</div>
+        </header>
+
+        <div class="exam-container">
+            <div class="exam-info">
+                <p><strong>Instructions:</strong></p>
+                <ul>
+                    <li>Read each question carefully before answering</li>
+                    <li>You can only select one answer per question</li>
+                    <li>The exam will auto-submit when time expires</li>
+                    <li>Do not refresh the page during the exam</li>
+                </ul>
+            </div>
+
+            <div id="questionsContainer">
+                <!-- Questions will be loaded here dynamically -->
+            </div>
+
+            <div class="navigation">
+                <button class="nav-btn" onclick="window.location.href='student-dashboard.html'">Exit Exam</button>
+                <button class="nav-btn primary" onclick="submitExam()">Submit Exam</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

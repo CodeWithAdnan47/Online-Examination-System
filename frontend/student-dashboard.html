@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Online Examination System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadStudentDashboard()">
+    <div class="container">
+        <header>
+            <h1>Student Dashboard</h1>
+            <div class="user-info">
+                <h2>Welcome, <span id="userName">Student</span>!</h2>
+                <button class="btn" onclick="logout()" style="background: #dc3545; max-width: 150px;">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <section class="available-exams">
+                <h2>Available Exams</h2>
+                <div class="exams-grid" id="examsGrid">
+                    <div class="loading">Loading exams...</div>
+                </div>
+            </section>
+
+            <section class="recent-results">
+                <div id="recentResults">
+                    <h3>Recent Results</h3>
+                    <p>No recent results available.</p>
+                </div>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <button class="btn" onclick="window.location.href='results.html'">View All Results</button>
+                    <button class="btn" onclick="logout()" style="background: #6c757d;">Logout</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
